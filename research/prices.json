@@ -1,0 +1,36 @@
+{
+  "brand": "Mawasem Al Day3aa",
+  "products": [
+    {
+      "title": "Water Rose (Bottle) \u2013 Mawasem Al Day3aa",
+      "url": "https://madebynaturelb.com/shop/rose-water-bottle-mwassem-al-day3a/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Water-Rose-Bottle-Mawasem-Al-Day3aa-scaled.jpeg",
+      "price": "8.00",
+      "file": "rose-water-bottle-mwassem-al-day3a.jpeg"
+    },
+    {
+      "title": "Apricot Jam (Jar) \u2013 Mawasem Al Day3aa",
+      "url": "https://madebynaturelb.com/shop/apricot-jam-jar-mwassem-al-day3a/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Apricot-Jam-Jar-Mawasem-Al-Day3aa-scaled.jpeg",
+      "price": "7.00",
+      "file": "apricot-jam-jar-mwassem-al-day3a.jpeg"
+    },
+    {
+      "title": "Mallet Al Smeed (Bag) \u2013 Mawasem Al Day3aa",
+      "url": "https://madebynaturelb.com/shop/milet-al-smid-bag-mwassem-al-day3a/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Mallet-Al-Smeed-Bag-Mawasem-Al-Day3aa-scaled.jpeg",
+      "price": "1.00",
+      "file": "milet-al-smid-bag-mwassem-al-day3a.jpeg"
+    },
+    {
+      "title": "Kaak Al Abbas (Bag) \u2013 Mawasem Al Day3aa",
+      "url": "https://madebynaturelb.com/shop/kaak-al-abbas-bag-mwassem-al-day3a/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Kaak-Al-Abbas-Bag-Mawasem-Al-Day3aa-scaled.jpeg",
+      "price": "1.00",
+      "file": "kaak-al-abbas-bag-mwassem-al-day3a.jpeg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=mwassem-al-day3a"
+}
